@@ -1,0 +1,29 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg-configuration.schema.json",
+  "default-registry": {
+    "kind": "git",
+    "baseline": "74e6536215718009aae747d86d84b78376bf9e09",
+    "repository": "https://github.com/Microsoft/vcpkg"
+  },
+  "registries": [
+    {
+      "kind": "git",
+      "repository": "https://github.com/wire-network/wire-vcpkg-registry",
+      "baseline": "60ff75fd19acd98f79898cc5c5aad5e36233610c",
+      "packages": [
+        "boost",
+        "softfloat",
+        "libsodium",
+        "ethash",
+        "catch2",
+        "cli11",
+        "curl",
+        "boringssl-custom",
+        "secp256k1-internal",
+        "bn256",
+        "bls12-381",
+        "wire-sys-vm"
+      ]
+    }
+  ]
+}
